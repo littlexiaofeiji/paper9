@@ -1,0 +1,2014 @@
+{
+  "dataset_root": "/data/daiyu/experiment9/test_parameter/test_S64_R3",
+  "quality_metric": "ESTOI",
+  "category_range": [
+    1,
+    100
+  ],
+  "wav_count_per_folder": 100,
+  "candidate_pool": "all 200 records per category, including initialization",
+  "ranking": "raw ESTOI; no Attack filter; no combined-score ranking",
+  "tie_break": "smallest sample_id; the same candidate may appear in both folders",
+  "selections": [
+    {
+      "category": "Category1",
+      "selection": "highest_estoi",
+      "sample_id": 7,
+      "quality": 0.944270827550566,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category1/bo_captcha/bo_category1_007.wav",
+      "output_audio": "highest_estoi/Category001.wav",
+      "source_sha256": "998c70fceab871b93c799877ec616be3c1b5459a1df1f44f833ec4bfc90fbcb5"
+    },
+    {
+      "category": "Category1",
+      "selection": "lowest_estoi",
+      "sample_id": 159,
+      "quality": 0.3375180000793214,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category1/bo_captcha/bo_category1_159.wav",
+      "output_audio": "lowest_estoi/Category001.wav",
+      "source_sha256": "f95795649a6ef2ae9bc37610737ddcf3de8d2a75727e6a09d0633bd09a6bcf05"
+    },
+    {
+      "category": "Category2",
+      "selection": "highest_estoi",
+      "sample_id": 8,
+      "quality": 0.979585479870003,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category2/bo_captcha/bo_category2_008.wav",
+      "output_audio": "highest_estoi/Category002.wav",
+      "source_sha256": "2a771d608c56cc1e0f8b94d3497562a4acb5184d9a8e52f4e9cebc64348e9a06"
+    },
+    {
+      "category": "Category2",
+      "selection": "lowest_estoi",
+      "sample_id": 86,
+      "quality": 0.6008096143593286,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category2/bo_captcha/bo_category2_086.wav",
+      "output_audio": "lowest_estoi/Category002.wav",
+      "source_sha256": "fc308331e12be0b64693cbd338441d2d7580d8e555ab6d001e8f51173b91c4d2"
+    },
+    {
+      "category": "Category3",
+      "selection": "highest_estoi",
+      "sample_id": 16,
+      "quality": 0.9185564004366964,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category3/bo_captcha/bo_category3_016.wav",
+      "output_audio": "highest_estoi/Category003.wav",
+      "source_sha256": "886d37707f3d4b0c63b7faa5117b1f5c2b6fd1cf177a53328f9d97151e3cdbf2"
+    },
+    {
+      "category": "Category3",
+      "selection": "lowest_estoi",
+      "sample_id": 200,
+      "quality": 0.41591109643882357,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category3/bo_captcha/bo_category3_200.wav",
+      "output_audio": "lowest_estoi/Category003.wav",
+      "source_sha256": "8cfc54bc173d9a3e8cd4ed71712262af5be0f1b5b78352ffdde2eab2451bc2ec"
+    },
+    {
+      "category": "Category4",
+      "selection": "highest_estoi",
+      "sample_id": 130,
+      "quality": 0.888808916149932,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category4/bo_captcha/bo_category4_130.wav",
+      "output_audio": "highest_estoi/Category004.wav",
+      "source_sha256": "e58038dade639700713d513b017c1310dcb54a5cab54703ec7d2d05e2d031bb9"
+    },
+    {
+      "category": "Category4",
+      "selection": "lowest_estoi",
+      "sample_id": 101,
+      "quality": 0.3533667039123108,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category4/bo_captcha/bo_category4_101.wav",
+      "output_audio": "lowest_estoi/Category004.wav",
+      "source_sha256": "03c53e386d7eb39b5be7e80c722e8593a4e0082e50f1694116d38029e5038d7e"
+    },
+    {
+      "category": "Category5",
+      "selection": "highest_estoi",
+      "sample_id": 193,
+      "quality": 0.9737174671344838,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category5/bo_captcha/bo_category5_193.wav",
+      "output_audio": "highest_estoi/Category005.wav",
+      "source_sha256": "0f0209f69e273bf59eb4f8c00767a5e1d90b0d62c0fcf5e1f693d6f48150753f"
+    },
+    {
+      "category": "Category5",
+      "selection": "lowest_estoi",
+      "sample_id": 149,
+      "quality": 0.5376553487536311,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category5/bo_captcha/bo_category5_149.wav",
+      "output_audio": "lowest_estoi/Category005.wav",
+      "source_sha256": "7dbad4d362d219f805c8c24d6125ba868b42a91d136e712e276dade15e72fa12"
+    },
+    {
+      "category": "Category6",
+      "selection": "highest_estoi",
+      "sample_id": 59,
+      "quality": 0.9643283334924484,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category6/bo_captcha/bo_category6_059.wav",
+      "output_audio": "highest_estoi/Category006.wav",
+      "source_sha256": "c010dc036e3e83d56f58b0b28c2e1b1e8d65d4f5c18a84eb70e15cf6e0490a5c"
+    },
+    {
+      "category": "Category6",
+      "selection": "lowest_estoi",
+      "sample_id": 94,
+      "quality": 0.40096624712621326,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category6/bo_captcha/bo_category6_094.wav",
+      "output_audio": "lowest_estoi/Category006.wav",
+      "source_sha256": "d08492d9d82a0a4d64dc8ed571974667ac011f5d5e68cf0a3b3033c1e0a0f4a7"
+    },
+    {
+      "category": "Category7",
+      "selection": "highest_estoi",
+      "sample_id": 53,
+      "quality": 0.9216132956202013,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category7/bo_captcha/bo_category7_053.wav",
+      "output_audio": "highest_estoi/Category007.wav",
+      "source_sha256": "fc20f7e943f9e3eb0452c846209ab28cd604742356085d123697be1ce5133749"
+    },
+    {
+      "category": "Category7",
+      "selection": "lowest_estoi",
+      "sample_id": 103,
+      "quality": 0.37948278044823996,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category7/bo_captcha/bo_category7_103.wav",
+      "output_audio": "lowest_estoi/Category007.wav",
+      "source_sha256": "f79a2423fffa866973ea0546cb63083a2f87f2f422bef375837eca197b564df9"
+    },
+    {
+      "category": "Category8",
+      "selection": "highest_estoi",
+      "sample_id": 188,
+      "quality": 0.8901771152380078,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category8/bo_captcha/bo_category8_188.wav",
+      "output_audio": "highest_estoi/Category008.wav",
+      "source_sha256": "3218b2c63d7df371c62cd9d3801752a3675e545c29861f9c294f9025c36ac918"
+    },
+    {
+      "category": "Category8",
+      "selection": "lowest_estoi",
+      "sample_id": 196,
+      "quality": 0.46435951091238514,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category8/bo_captcha/bo_category8_196.wav",
+      "output_audio": "lowest_estoi/Category008.wav",
+      "source_sha256": "6530c8f7c150e8ca1cbf65ab0df0e17eb787e4def3f5fda0593c643548283f73"
+    },
+    {
+      "category": "Category9",
+      "selection": "highest_estoi",
+      "sample_id": 88,
+      "quality": 0.9718675326024283,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category9/bo_captcha/bo_category9_088.wav",
+      "output_audio": "highest_estoi/Category009.wav",
+      "source_sha256": "93cf84741e7b99d59d5519aeb365ae5b411930bce4121f96953b5d302018f0ab"
+    },
+    {
+      "category": "Category9",
+      "selection": "lowest_estoi",
+      "sample_id": 91,
+      "quality": 0.22992451575732997,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category9/bo_captcha/bo_category9_091.wav",
+      "output_audio": "lowest_estoi/Category009.wav",
+      "source_sha256": "a1410b7e6810bf7abfb11bc24a385ba5a723be92b96b965746f1f66b614b9b93"
+    },
+    {
+      "category": "Category10",
+      "selection": "highest_estoi",
+      "sample_id": 46,
+      "quality": 0.9516914662961934,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category10/bo_captcha/bo_category10_046.wav",
+      "output_audio": "highest_estoi/Category010.wav",
+      "source_sha256": "ac5c9a29e83f64619d133d108659502e8d638299cfa2207e1c6e0cfe38ed893a"
+    },
+    {
+      "category": "Category10",
+      "selection": "lowest_estoi",
+      "sample_id": 72,
+      "quality": 0.5040033957806659,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category10/bo_captcha/bo_category10_072.wav",
+      "output_audio": "lowest_estoi/Category010.wav",
+      "source_sha256": "7d13ef365daf67a7188d7885127bc8d25b9567e6929b1769649e4e87d0144225"
+    },
+    {
+      "category": "Category11",
+      "selection": "highest_estoi",
+      "sample_id": 109,
+      "quality": 0.8681517492931414,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category11/bo_captcha/bo_category11_109.wav",
+      "output_audio": "highest_estoi/Category011.wav",
+      "source_sha256": "4cd3f40ed726b0f2df2df9e422fc9268d1b31518256d278d979977930cccb6d2"
+    },
+    {
+      "category": "Category11",
+      "selection": "lowest_estoi",
+      "sample_id": 1,
+      "quality": 0.5917236452345657,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category11/bo_captcha/bo_category11_001.wav",
+      "output_audio": "lowest_estoi/Category011.wav",
+      "source_sha256": "357dadb50ed00d900748959ff35e44baf278bc7b58e47339f3bb0996dc592382"
+    },
+    {
+      "category": "Category12",
+      "selection": "highest_estoi",
+      "sample_id": 129,
+      "quality": 0.9172309286709213,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category12/bo_captcha/bo_category12_129.wav",
+      "output_audio": "highest_estoi/Category012.wav",
+      "source_sha256": "3dcddc7ce9ed3a08b3a30e08696ba94e7aa137639432304c58a15bfd70481aca"
+    },
+    {
+      "category": "Category12",
+      "selection": "lowest_estoi",
+      "sample_id": 62,
+      "quality": 0.2729302405964443,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category12/bo_captcha/bo_category12_062.wav",
+      "output_audio": "lowest_estoi/Category012.wav",
+      "source_sha256": "b1ea852a7ecb2aed29e7de12820c930a8e52f6e371178af486f80150beda53fd"
+    },
+    {
+      "category": "Category13",
+      "selection": "highest_estoi",
+      "sample_id": 1,
+      "quality": 0.9054148282236828,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category13/bo_captcha/bo_category13_001.wav",
+      "output_audio": "highest_estoi/Category013.wav",
+      "source_sha256": "6027cc12e9d6496dad3f47fe94e78b95928008da4eec391d91aa3e3bfe9c56b2"
+    },
+    {
+      "category": "Category13",
+      "selection": "lowest_estoi",
+      "sample_id": 30,
+      "quality": 0.3259344201549483,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category13/bo_captcha/bo_category13_030.wav",
+      "output_audio": "lowest_estoi/Category013.wav",
+      "source_sha256": "1e7d3f55190a43f70428ac9dcf6b2483d4e220a82b1c2d73c356bde7028a5811"
+    },
+    {
+      "category": "Category14",
+      "selection": "highest_estoi",
+      "sample_id": 25,
+      "quality": 0.8440318335222252,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category14/bo_captcha/bo_category14_025.wav",
+      "output_audio": "highest_estoi/Category014.wav",
+      "source_sha256": "46fc6d538b472bd3bdf3e2ad6e2fc6eb7354618ce1d9350654c24f618dcc1c5c"
+    },
+    {
+      "category": "Category14",
+      "selection": "lowest_estoi",
+      "sample_id": 63,
+      "quality": 0.39474501045374877,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category14/bo_captcha/bo_category14_063.wav",
+      "output_audio": "lowest_estoi/Category014.wav",
+      "source_sha256": "f81bd4f6de0e82c918a619ea6e3d1aebe1b0a17ffb18a0b348eb6a7206e3564b"
+    },
+    {
+      "category": "Category15",
+      "selection": "highest_estoi",
+      "sample_id": 5,
+      "quality": 0.9760386568476008,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category15/bo_captcha/bo_category15_005.wav",
+      "output_audio": "highest_estoi/Category015.wav",
+      "source_sha256": "149434dfcd81377875fd13877175ba983ab7b1943cd74ab2f0f889605fbecb9c"
+    },
+    {
+      "category": "Category15",
+      "selection": "lowest_estoi",
+      "sample_id": 3,
+      "quality": 0.41408788690722875,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category15/bo_captcha/bo_category15_003.wav",
+      "output_audio": "lowest_estoi/Category015.wav",
+      "source_sha256": "1d2daacc7b697640e518d4baec0bbc61b5a74937242cfaa43f263b7086ed63d2"
+    },
+    {
+      "category": "Category16",
+      "selection": "highest_estoi",
+      "sample_id": 12,
+      "quality": 0.9495963953694155,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category16/bo_captcha/bo_category16_012.wav",
+      "output_audio": "highest_estoi/Category016.wav",
+      "source_sha256": "53e9960fca81dbecde2a5cc28e675b96307faaded97dbfaa800f406ed378e8b5"
+    },
+    {
+      "category": "Category16",
+      "selection": "lowest_estoi",
+      "sample_id": 156,
+      "quality": 0.3455434756451679,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category16/bo_captcha/bo_category16_156.wav",
+      "output_audio": "lowest_estoi/Category016.wav",
+      "source_sha256": "cc84e3bc613c0d68fe9a122f10594e05b283c9667ae0d6bc703496e1c8a2f0fd"
+    },
+    {
+      "category": "Category17",
+      "selection": "highest_estoi",
+      "sample_id": 184,
+      "quality": 0.9422827689935891,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category17/bo_captcha/bo_category17_184.wav",
+      "output_audio": "highest_estoi/Category017.wav",
+      "source_sha256": "d61610c38e4ebc63e8d6993434397a75fd4dc3706bd9b5bf776c7b6622e7c44c"
+    },
+    {
+      "category": "Category17",
+      "selection": "lowest_estoi",
+      "sample_id": 154,
+      "quality": 0.43917652256612666,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category17/bo_captcha/bo_category17_154.wav",
+      "output_audio": "lowest_estoi/Category017.wav",
+      "source_sha256": "ada1a2995261a51d091af9bafbd49ea0279a8d724e8d23f4c58b8a6412eafc56"
+    },
+    {
+      "category": "Category18",
+      "selection": "highest_estoi",
+      "sample_id": 95,
+      "quality": 0.943119599478995,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category18/bo_captcha/bo_category18_095.wav",
+      "output_audio": "highest_estoi/Category018.wav",
+      "source_sha256": "b2b835a9da972a41a35c48ee9aa30e77d83d96a0d18e3b9759709e6b5b5d5449"
+    },
+    {
+      "category": "Category18",
+      "selection": "lowest_estoi",
+      "sample_id": 195,
+      "quality": 0.5244783247093986,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category18/bo_captcha/bo_category18_195.wav",
+      "output_audio": "lowest_estoi/Category018.wav",
+      "source_sha256": "19d1a53a336018d032d1b075bb2f90970fe17630a9f6d46b66267c9ac3616eee"
+    },
+    {
+      "category": "Category19",
+      "selection": "highest_estoi",
+      "sample_id": 74,
+      "quality": 0.9434919760726441,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category19/bo_captcha/bo_category19_074.wav",
+      "output_audio": "highest_estoi/Category019.wav",
+      "source_sha256": "88e3cbd574c4d78a342fd3298eabfb34e65c10f5beaf7ce56f568bf7bf40e498"
+    },
+    {
+      "category": "Category19",
+      "selection": "lowest_estoi",
+      "sample_id": 32,
+      "quality": 0.3614236502738374,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category19/bo_captcha/bo_category19_032.wav",
+      "output_audio": "lowest_estoi/Category019.wav",
+      "source_sha256": "d5841b3fce99f13c9213a451e72d43431780e361860b3d7d20d326201f74e2ca"
+    },
+    {
+      "category": "Category20",
+      "selection": "highest_estoi",
+      "sample_id": 19,
+      "quality": 0.934582022371142,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category20/bo_captcha/bo_category20_019.wav",
+      "output_audio": "highest_estoi/Category020.wav",
+      "source_sha256": "a9d084deb1fc32c3890abeb23336ca776455c94e6e43cf98eee4a964c7c30363"
+    },
+    {
+      "category": "Category20",
+      "selection": "lowest_estoi",
+      "sample_id": 28,
+      "quality": 0.5165991362167122,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category20/bo_captcha/bo_category20_028.wav",
+      "output_audio": "lowest_estoi/Category020.wav",
+      "source_sha256": "d34084ec98219065c5319e9ba0e6a8874c773c85296aaf8569bc6c3f61ff46e1"
+    },
+    {
+      "category": "Category21",
+      "selection": "highest_estoi",
+      "sample_id": 59,
+      "quality": 0.9673331899089312,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category21/bo_captcha/bo_category21_059.wav",
+      "output_audio": "highest_estoi/Category021.wav",
+      "source_sha256": "902a34d4c679ce6680517063c9740a19d3e517fee2144d1c26447b29b78674d7"
+    },
+    {
+      "category": "Category21",
+      "selection": "lowest_estoi",
+      "sample_id": 5,
+      "quality": 0.5336541962220467,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category21/bo_captcha/bo_category21_005.wav",
+      "output_audio": "lowest_estoi/Category021.wav",
+      "source_sha256": "08b0ec6ec227a915c5338f66a1ccfbb70e6a3be9fbaa52cddb8e7b1afe6874ff"
+    },
+    {
+      "category": "Category22",
+      "selection": "highest_estoi",
+      "sample_id": 59,
+      "quality": 0.9354532997698676,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category22/bo_captcha/bo_category22_059.wav",
+      "output_audio": "highest_estoi/Category022.wav",
+      "source_sha256": "2fdb2f9dd81c65b2e2363e4c103ef14422172fc0bb4339a46df9ceef0775d5ab"
+    },
+    {
+      "category": "Category22",
+      "selection": "lowest_estoi",
+      "sample_id": 137,
+      "quality": 0.28752317119660703,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category22/bo_captcha/bo_category22_137.wav",
+      "output_audio": "lowest_estoi/Category022.wav",
+      "source_sha256": "096aa76bdd1c0aa149275ffc0d8825e1054470a67a3912a25a1e89d5064ea997"
+    },
+    {
+      "category": "Category23",
+      "selection": "highest_estoi",
+      "sample_id": 169,
+      "quality": 0.9821012953858181,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category23/bo_captcha/bo_category23_169.wav",
+      "output_audio": "highest_estoi/Category023.wav",
+      "source_sha256": "ad1dea74167a71a2f697e898d871abb88cec8aae48f307dd5d65eec19dbe3f28"
+    },
+    {
+      "category": "Category23",
+      "selection": "lowest_estoi",
+      "sample_id": 125,
+      "quality": 0.66070345674593,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category23/bo_captcha/bo_category23_125.wav",
+      "output_audio": "lowest_estoi/Category023.wav",
+      "source_sha256": "013a178427c8fae9141947a994e0562bf60b7e880bef9dee077cd877e5589d47"
+    },
+    {
+      "category": "Category24",
+      "selection": "highest_estoi",
+      "sample_id": 105,
+      "quality": 0.7847651164993166,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category24/bo_captcha/bo_category24_105.wav",
+      "output_audio": "highest_estoi/Category024.wav",
+      "source_sha256": "2fbc1e3bca3e4888e17d866766347c5db8e9f577575ddc43d1177564df290bf8"
+    },
+    {
+      "category": "Category24",
+      "selection": "lowest_estoi",
+      "sample_id": 38,
+      "quality": 0.33105112839766665,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category24/bo_captcha/bo_category24_038.wav",
+      "output_audio": "lowest_estoi/Category024.wav",
+      "source_sha256": "925765d31a63c9c53b56d3227fc18362dce7175a3cd4a51bdf21ff893f7afe30"
+    },
+    {
+      "category": "Category25",
+      "selection": "highest_estoi",
+      "sample_id": 11,
+      "quality": 0.884341520843138,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category25/bo_captcha/bo_category25_011.wav",
+      "output_audio": "highest_estoi/Category025.wav",
+      "source_sha256": "5f7580b54fa5685c3c2038024cd940da242009631db3bd58aacd6369afa8e70d"
+    },
+    {
+      "category": "Category25",
+      "selection": "lowest_estoi",
+      "sample_id": 179,
+      "quality": 0.2957262013839575,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category25/bo_captcha/bo_category25_179.wav",
+      "output_audio": "lowest_estoi/Category025.wav",
+      "source_sha256": "151b34135d84056e135a1d9bfd46405d892c5d059a5a440075d7c59a2afc6c2c"
+    },
+    {
+      "category": "Category26",
+      "selection": "highest_estoi",
+      "sample_id": 131,
+      "quality": 0.9113576587119601,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category26/bo_captcha/bo_category26_131.wav",
+      "output_audio": "highest_estoi/Category026.wav",
+      "source_sha256": "e866fecad67511b86e901db7d6e1af508ecf2152f459ebe2a94f327beff95e5f"
+    },
+    {
+      "category": "Category26",
+      "selection": "lowest_estoi",
+      "sample_id": 172,
+      "quality": 0.2799603798373351,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category26/bo_captcha/bo_category26_172.wav",
+      "output_audio": "lowest_estoi/Category026.wav",
+      "source_sha256": "9d55a68522239dbc0fa226024bd44018dc8308a0c12e1e62dd850b8a4cf1820e"
+    },
+    {
+      "category": "Category27",
+      "selection": "highest_estoi",
+      "sample_id": 17,
+      "quality": 0.9357917836529136,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category27/bo_captcha/bo_category27_017.wav",
+      "output_audio": "highest_estoi/Category027.wav",
+      "source_sha256": "2b049db00b941e1f61e306f5594e7425f85ee2bb42d0b343ceedd394f980e378"
+    },
+    {
+      "category": "Category27",
+      "selection": "lowest_estoi",
+      "sample_id": 3,
+      "quality": 0.6453631085276189,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category27/bo_captcha/bo_category27_003.wav",
+      "output_audio": "lowest_estoi/Category027.wav",
+      "source_sha256": "3941d7d200e3f914d8f5a37a73907e7c2f1da4949045b573e23f28c1e04e363e"
+    },
+    {
+      "category": "Category28",
+      "selection": "highest_estoi",
+      "sample_id": 65,
+      "quality": 0.961612244870394,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category28/bo_captcha/bo_category28_065.wav",
+      "output_audio": "highest_estoi/Category028.wav",
+      "source_sha256": "e1bfd893378b164736e61bcebca42d1521e861d385c47cfa236f2c913f72dc87"
+    },
+    {
+      "category": "Category28",
+      "selection": "lowest_estoi",
+      "sample_id": 117,
+      "quality": 0.4879584181326576,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category28/bo_captcha/bo_category28_117.wav",
+      "output_audio": "lowest_estoi/Category028.wav",
+      "source_sha256": "42a25c7b1eeb1af20dfda343de1ab44cb486a1175e5985a544d084a15dc428ec"
+    },
+    {
+      "category": "Category29",
+      "selection": "highest_estoi",
+      "sample_id": 18,
+      "quality": 0.9224442982163804,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category29/bo_captcha/bo_category29_018.wav",
+      "output_audio": "highest_estoi/Category029.wav",
+      "source_sha256": "d489c89d9320257a6269bbe6326a6a08b84c94a83304a276969c5f2eaac2038b"
+    },
+    {
+      "category": "Category29",
+      "selection": "lowest_estoi",
+      "sample_id": 45,
+      "quality": 0.4524350929898197,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category29/bo_captcha/bo_category29_045.wav",
+      "output_audio": "lowest_estoi/Category029.wav",
+      "source_sha256": "51fdddacf9aa154764842c289f9ca5409a18f4f18111a302c4c6750b4b1bd182"
+    },
+    {
+      "category": "Category30",
+      "selection": "highest_estoi",
+      "sample_id": 10,
+      "quality": 0.9135461210087426,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category30/bo_captcha/bo_category30_010.wav",
+      "output_audio": "highest_estoi/Category030.wav",
+      "source_sha256": "25c750e07721a766ed27af1193aa1883b61611e8d571d1994b376f971eb0c4c6"
+    },
+    {
+      "category": "Category30",
+      "selection": "lowest_estoi",
+      "sample_id": 108,
+      "quality": 0.2655289865355782,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category30/bo_captcha/bo_category30_108.wav",
+      "output_audio": "lowest_estoi/Category030.wav",
+      "source_sha256": "1edecc25cd1660002faf31695cdd4916d94500c8a01819597ced491b6a27bb15"
+    },
+    {
+      "category": "Category31",
+      "selection": "highest_estoi",
+      "sample_id": 197,
+      "quality": 0.9358397977400296,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category31/bo_captcha/bo_category31_197.wav",
+      "output_audio": "highest_estoi/Category031.wav",
+      "source_sha256": "cb3335dea7af03690f05191792ad6c45c4a9db1309384ec7b1a53bc839468d91"
+    },
+    {
+      "category": "Category31",
+      "selection": "lowest_estoi",
+      "sample_id": 159,
+      "quality": 0.41767981545383037,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category31/bo_captcha/bo_category31_159.wav",
+      "output_audio": "lowest_estoi/Category031.wav",
+      "source_sha256": "d77381f1077c21063217653b8152414af12915e740e4e91b89c6f014a03cbf44"
+    },
+    {
+      "category": "Category32",
+      "selection": "highest_estoi",
+      "sample_id": 33,
+      "quality": 0.88753555536538,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category32/bo_captcha/bo_category32_033.wav",
+      "output_audio": "highest_estoi/Category032.wav",
+      "source_sha256": "8cd666675e62fe5c7063020db1747aa81b7205ab8ac31c2db933d2957b045af3"
+    },
+    {
+      "category": "Category32",
+      "selection": "lowest_estoi",
+      "sample_id": 191,
+      "quality": 0.2521273460497186,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category32/bo_captcha/bo_category32_191.wav",
+      "output_audio": "lowest_estoi/Category032.wav",
+      "source_sha256": "9c521e39abe365751d9853ba0976489bf6e85351a2e956409851c74ad2f2ae7d"
+    },
+    {
+      "category": "Category33",
+      "selection": "highest_estoi",
+      "sample_id": 17,
+      "quality": 0.9247059943235175,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category33/bo_captcha/bo_category33_017.wav",
+      "output_audio": "highest_estoi/Category033.wav",
+      "source_sha256": "e824aaaf1943ab94290d57242fb3b1b8163e4a2cf3e33cd4d16b48eca6266e9f"
+    },
+    {
+      "category": "Category33",
+      "selection": "lowest_estoi",
+      "sample_id": 112,
+      "quality": 0.20268320428739628,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category33/bo_captcha/bo_category33_112.wav",
+      "output_audio": "lowest_estoi/Category033.wav",
+      "source_sha256": "473a722e9a78d14800cbf737881929a42452cadb5bbff20859790d1de1efc127"
+    },
+    {
+      "category": "Category34",
+      "selection": "highest_estoi",
+      "sample_id": 127,
+      "quality": 0.9629017042986541,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category34/bo_captcha/bo_category34_127.wav",
+      "output_audio": "highest_estoi/Category034.wav",
+      "source_sha256": "09a0689c5d9a1ee6f620889329ef89ac2b9a37671e98a89fd14f6c1e36cc2876"
+    },
+    {
+      "category": "Category34",
+      "selection": "lowest_estoi",
+      "sample_id": 110,
+      "quality": 0.40929897523895736,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category34/bo_captcha/bo_category34_110.wav",
+      "output_audio": "lowest_estoi/Category034.wav",
+      "source_sha256": "029dd28d8827827739afcc0a1d6d7fd4afb71573475e18604f87101ff0000a9c"
+    },
+    {
+      "category": "Category35",
+      "selection": "highest_estoi",
+      "sample_id": 58,
+      "quality": 0.9416085236668186,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category35/bo_captcha/bo_category35_058.wav",
+      "output_audio": "highest_estoi/Category035.wav",
+      "source_sha256": "c1da4576dc1dd33b186a6610d52179a5ee35bdca07697a23e6023219ec0bbd5c"
+    },
+    {
+      "category": "Category35",
+      "selection": "lowest_estoi",
+      "sample_id": 151,
+      "quality": 0.5846889039915454,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category35/bo_captcha/bo_category35_151.wav",
+      "output_audio": "lowest_estoi/Category035.wav",
+      "source_sha256": "0e60cf789f1c420a7f9636b730ebd731133df2617429f24fda6ef3a9fe277dd8"
+    },
+    {
+      "category": "Category36",
+      "selection": "highest_estoi",
+      "sample_id": 199,
+      "quality": 0.9166687423686645,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category36/bo_captcha/bo_category36_199.wav",
+      "output_audio": "highest_estoi/Category036.wav",
+      "source_sha256": "31d7bcd7399c1e2f18db2a896b1d291f8f39e420916ad1403d1b903c633cc084"
+    },
+    {
+      "category": "Category36",
+      "selection": "lowest_estoi",
+      "sample_id": 194,
+      "quality": 0.4476203156804212,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category36/bo_captcha/bo_category36_194.wav",
+      "output_audio": "lowest_estoi/Category036.wav",
+      "source_sha256": "733085e02c6d592bd99e3d3c4f152e93d822411bbb55441232b095e53e92346f"
+    },
+    {
+      "category": "Category37",
+      "selection": "highest_estoi",
+      "sample_id": 45,
+      "quality": 0.9340240172960542,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category37/bo_captcha/bo_category37_045.wav",
+      "output_audio": "highest_estoi/Category037.wav",
+      "source_sha256": "e4a42beb7e84535b4ddd757dd41b6473bb03618fdb66ad16abf767b7c073835a"
+    },
+    {
+      "category": "Category37",
+      "selection": "lowest_estoi",
+      "sample_id": 8,
+      "quality": 0.39069419849375536,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category37/bo_captcha/bo_category37_008.wav",
+      "output_audio": "lowest_estoi/Category037.wav",
+      "source_sha256": "1e43870a52ef7afe4c2acc8b19cccbbe05270642c730ee94f9e98aba2c4a60c7"
+    },
+    {
+      "category": "Category38",
+      "selection": "highest_estoi",
+      "sample_id": 11,
+      "quality": 0.9086374933338099,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category38/bo_captcha/bo_category38_011.wav",
+      "output_audio": "highest_estoi/Category038.wav",
+      "source_sha256": "65624fb6bf34191071b9d17b9b92a46c1091140cbe906568dbb80f8792d99962"
+    },
+    {
+      "category": "Category38",
+      "selection": "lowest_estoi",
+      "sample_id": 107,
+      "quality": 0.42027003911208083,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category38/bo_captcha/bo_category38_107.wav",
+      "output_audio": "lowest_estoi/Category038.wav",
+      "source_sha256": "cd93336f42667353b0a21bed71242a19c79621c78b377b67e805660fc9f8ebb9"
+    },
+    {
+      "category": "Category39",
+      "selection": "highest_estoi",
+      "sample_id": 120,
+      "quality": 0.9380984710273959,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category39/bo_captcha/bo_category39_120.wav",
+      "output_audio": "highest_estoi/Category039.wav",
+      "source_sha256": "07005bb7af14d237e10906b3d7e70bd3043183fdb58fa60a7c273fc5f85c87f6"
+    },
+    {
+      "category": "Category39",
+      "selection": "lowest_estoi",
+      "sample_id": 21,
+      "quality": 0.46274168035082863,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category39/bo_captcha/bo_category39_021.wav",
+      "output_audio": "lowest_estoi/Category039.wav",
+      "source_sha256": "216de50d3d179ccaad9a50a2952a6a4a33e7498797f296710d9858774e77527a"
+    },
+    {
+      "category": "Category40",
+      "selection": "highest_estoi",
+      "sample_id": 16,
+      "quality": 0.9015118734840262,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category40/bo_captcha/bo_category40_016.wav",
+      "output_audio": "highest_estoi/Category040.wav",
+      "source_sha256": "a343c0578f1d4387f9823e6340e82212282074f3f22a3c5a2637386e552ea4fd"
+    },
+    {
+      "category": "Category40",
+      "selection": "lowest_estoi",
+      "sample_id": 65,
+      "quality": 0.4791484202576187,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category40/bo_captcha/bo_category40_065.wav",
+      "output_audio": "lowest_estoi/Category040.wav",
+      "source_sha256": "2efce74b386271abd2e5444cb6e9c5aca55ddfbf7b5d8ab53661a5cf4e96277e"
+    },
+    {
+      "category": "Category41",
+      "selection": "highest_estoi",
+      "sample_id": 6,
+      "quality": 0.943858284998612,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category41/bo_captcha/bo_category41_006.wav",
+      "output_audio": "highest_estoi/Category041.wav",
+      "source_sha256": "86bbb46335c0a3ddff4cfc21f35ac5ea7722059b24c2505b1fc8b56b28b4e274"
+    },
+    {
+      "category": "Category41",
+      "selection": "lowest_estoi",
+      "sample_id": 81,
+      "quality": 0.48777646004871195,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category41/bo_captcha/bo_category41_081.wav",
+      "output_audio": "lowest_estoi/Category041.wav",
+      "source_sha256": "52e92fc8ab19b4ad91b08c5826438e619e1780dba543e4d500ed49ba33989b8f"
+    },
+    {
+      "category": "Category42",
+      "selection": "highest_estoi",
+      "sample_id": 83,
+      "quality": 0.7951053589665066,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category42/bo_captcha/bo_category42_083.wav",
+      "output_audio": "highest_estoi/Category042.wav",
+      "source_sha256": "33e6a9b6986d6cd0ce8460134ef0cc01d1e99c4dd40f75a063fa07b83cd6b2f2"
+    },
+    {
+      "category": "Category42",
+      "selection": "lowest_estoi",
+      "sample_id": 77,
+      "quality": 0.25979012736344975,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category42/bo_captcha/bo_category42_077.wav",
+      "output_audio": "lowest_estoi/Category042.wav",
+      "source_sha256": "bcf30d2f98062d792d48959977f93db55dc3e24a2d14f2fd039611f4a4a6cb06"
+    },
+    {
+      "category": "Category43",
+      "selection": "highest_estoi",
+      "sample_id": 14,
+      "quality": 0.968770969472331,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category43/bo_captcha/bo_category43_014.wav",
+      "output_audio": "highest_estoi/Category043.wav",
+      "source_sha256": "7f95f81df11cdd60f9858910a14c393e6dbc144deb2546ad7316b25a7f332a40"
+    },
+    {
+      "category": "Category43",
+      "selection": "lowest_estoi",
+      "sample_id": 13,
+      "quality": 0.40259915676123276,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category43/bo_captcha/bo_category43_013.wav",
+      "output_audio": "lowest_estoi/Category043.wav",
+      "source_sha256": "c23bf6609ebea8f1f792b00c788a9348ce0a478901201a78c80af52fdc5db06e"
+    },
+    {
+      "category": "Category44",
+      "selection": "highest_estoi",
+      "sample_id": 17,
+      "quality": 0.940182638969233,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category44/bo_captcha/bo_category44_017.wav",
+      "output_audio": "highest_estoi/Category044.wav",
+      "source_sha256": "12dbefa7eeb1c3c0c33d5ecd30443d0faca3e45dfd6b73e2decdc60d99c124ba"
+    },
+    {
+      "category": "Category44",
+      "selection": "lowest_estoi",
+      "sample_id": 50,
+      "quality": 0.4868747898968688,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category44/bo_captcha/bo_category44_050.wav",
+      "output_audio": "lowest_estoi/Category044.wav",
+      "source_sha256": "6cdb2824b2f8b5ff3340799a7621e0ba2185099bb9d02f3e95248eb5d1be91f7"
+    },
+    {
+      "category": "Category45",
+      "selection": "highest_estoi",
+      "sample_id": 154,
+      "quality": 0.9235662496581916,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category45/bo_captcha/bo_category45_154.wav",
+      "output_audio": "highest_estoi/Category045.wav",
+      "source_sha256": "4b20ddf21419321ea4f7abb127f34be48b82a03d58032259c0e6b5768e43f8b6"
+    },
+    {
+      "category": "Category45",
+      "selection": "lowest_estoi",
+      "sample_id": 105,
+      "quality": 0.37612473996102114,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category45/bo_captcha/bo_category45_105.wav",
+      "output_audio": "lowest_estoi/Category045.wav",
+      "source_sha256": "8d85d12dc019a0bcc77b399f41ae48efdeea26e9b47d964ac9b9136c5f42cc17"
+    },
+    {
+      "category": "Category46",
+      "selection": "highest_estoi",
+      "sample_id": 43,
+      "quality": 0.9298848554436904,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category46/bo_captcha/bo_category46_043.wav",
+      "output_audio": "highest_estoi/Category046.wav",
+      "source_sha256": "30983a4daf9c1877b131f6f5a99e38d338d4375e8b077fe8b5dd4998a37e1f37"
+    },
+    {
+      "category": "Category46",
+      "selection": "lowest_estoi",
+      "sample_id": 10,
+      "quality": 0.6320905251842424,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category46/bo_captcha/bo_category46_010.wav",
+      "output_audio": "lowest_estoi/Category046.wav",
+      "source_sha256": "447a6898749a88096a62b5025923b9f2888bdf3e61e835633493fd3e8c5e7f8f"
+    },
+    {
+      "category": "Category47",
+      "selection": "highest_estoi",
+      "sample_id": 17,
+      "quality": 0.9661484842663873,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category47/bo_captcha/bo_category47_017.wav",
+      "output_audio": "highest_estoi/Category047.wav",
+      "source_sha256": "de01ed6f66db655e3d77e81e6369755ecaec4e2715ea0272845aba98a38b2205"
+    },
+    {
+      "category": "Category47",
+      "selection": "lowest_estoi",
+      "sample_id": 172,
+      "quality": 0.46779883208626427,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category47/bo_captcha/bo_category47_172.wav",
+      "output_audio": "lowest_estoi/Category047.wav",
+      "source_sha256": "d343a06340c13f1d565b97889eae5c0fd588f916895d03bf497957c7b39fa4fe"
+    },
+    {
+      "category": "Category48",
+      "selection": "highest_estoi",
+      "sample_id": 11,
+      "quality": 0.9249992959565196,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category48/bo_captcha/bo_category48_011.wav",
+      "output_audio": "highest_estoi/Category048.wav",
+      "source_sha256": "a9d422bf0521b5b04f2ede740ebe22696e677fe109fcbf624b6c47fa2ac90741"
+    },
+    {
+      "category": "Category48",
+      "selection": "lowest_estoi",
+      "sample_id": 2,
+      "quality": 0.24884403690080645,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category48/bo_captcha/bo_category48_002.wav",
+      "output_audio": "lowest_estoi/Category048.wav",
+      "source_sha256": "a442ae0c1409165b2f962da47e23fd238ae0a916fc1d1694b79fcc267d5473b3"
+    },
+    {
+      "category": "Category49",
+      "selection": "highest_estoi",
+      "sample_id": 4,
+      "quality": 0.9293571842657703,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category49/bo_captcha/bo_category49_004.wav",
+      "output_audio": "highest_estoi/Category049.wav",
+      "source_sha256": "8ccb75806eb9b4b0846acd8b110436f3ff77a31b7783c42af6aec4f85d23fad5"
+    },
+    {
+      "category": "Category49",
+      "selection": "lowest_estoi",
+      "sample_id": 30,
+      "quality": 0.4215274394265364,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category49/bo_captcha/bo_category49_030.wav",
+      "output_audio": "lowest_estoi/Category049.wav",
+      "source_sha256": "f0b5393637933c1a0c86450499a6f589e378cbc8095aaaa2d86ebc8921979da6"
+    },
+    {
+      "category": "Category50",
+      "selection": "highest_estoi",
+      "sample_id": 4,
+      "quality": 0.905190484171451,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category50/bo_captcha/bo_category50_004.wav",
+      "output_audio": "highest_estoi/Category050.wav",
+      "source_sha256": "8cb2c1c4e38cb18e19a78f28fb1e2fa785600ae7b74318fe7bb4de3085f80080"
+    },
+    {
+      "category": "Category50",
+      "selection": "lowest_estoi",
+      "sample_id": 134,
+      "quality": 0.4347029754752512,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category50/bo_captcha/bo_category50_134.wav",
+      "output_audio": "lowest_estoi/Category050.wav",
+      "source_sha256": "fbdb5752ef4c298efce9b9930226e21eaf10b1e8a74ff888eca3fd7b7efb3c5a"
+    },
+    {
+      "category": "Category51",
+      "selection": "highest_estoi",
+      "sample_id": 8,
+      "quality": 0.88546512256577,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category51/bo_captcha/bo_category51_008.wav",
+      "output_audio": "highest_estoi/Category051.wav",
+      "source_sha256": "379f721af12ac822354f36416ef9cd0fd7a34da0f92b6f386ce80dcd72d94e5d"
+    },
+    {
+      "category": "Category51",
+      "selection": "lowest_estoi",
+      "sample_id": 82,
+      "quality": 0.31109853963964623,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category51/bo_captcha/bo_category51_082.wav",
+      "output_audio": "lowest_estoi/Category051.wav",
+      "source_sha256": "5bf0755e2d0c44a22261126333f2a80e9aae664bd01368dd94d5ada9b69a2831"
+    },
+    {
+      "category": "Category52",
+      "selection": "highest_estoi",
+      "sample_id": 3,
+      "quality": 0.9195131955236411,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category52/bo_captcha/bo_category52_003.wav",
+      "output_audio": "highest_estoi/Category052.wav",
+      "source_sha256": "58fc76cc75bb04d766cf815578f826e9b07495c6811374973bb7ff14f990b3f3"
+    },
+    {
+      "category": "Category52",
+      "selection": "lowest_estoi",
+      "sample_id": 44,
+      "quality": 0.3371485206396998,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category52/bo_captcha/bo_category52_044.wav",
+      "output_audio": "lowest_estoi/Category052.wav",
+      "source_sha256": "dd43ebde36f5cce73c7d3c744d399cc921f283f8b5f7e04d79206d37284f5169"
+    },
+    {
+      "category": "Category53",
+      "selection": "highest_estoi",
+      "sample_id": 2,
+      "quality": 0.9681902963371456,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category53/bo_captcha/bo_category53_002.wav",
+      "output_audio": "highest_estoi/Category053.wav",
+      "source_sha256": "c3b21f31bfe1f924baba92d7ed5be04a147a7ea450b868b6f94628dbc1bbc328"
+    },
+    {
+      "category": "Category53",
+      "selection": "lowest_estoi",
+      "sample_id": 34,
+      "quality": 0.5356757161565058,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category53/bo_captcha/bo_category53_034.wav",
+      "output_audio": "lowest_estoi/Category053.wav",
+      "source_sha256": "0f7c3b5f3231250d7abc82de10e1365b5e3643dcb156a820a0c15112c8bde958"
+    },
+    {
+      "category": "Category54",
+      "selection": "highest_estoi",
+      "sample_id": 1,
+      "quality": 0.9344779467931006,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category54/bo_captcha/bo_category54_001.wav",
+      "output_audio": "highest_estoi/Category054.wav",
+      "source_sha256": "d50551962789b36388bd929c3e03778e3ba0002ce9d6cfdafc37e33b9e3ecb0a"
+    },
+    {
+      "category": "Category54",
+      "selection": "lowest_estoi",
+      "sample_id": 172,
+      "quality": 0.2508600880681295,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category54/bo_captcha/bo_category54_172.wav",
+      "output_audio": "lowest_estoi/Category054.wav",
+      "source_sha256": "8ca9386722796cfa924744b20d5c1e756c5773717035f352dc69d728c8b29e08"
+    },
+    {
+      "category": "Category55",
+      "selection": "highest_estoi",
+      "sample_id": 12,
+      "quality": 0.9369384060481944,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category55/bo_captcha/bo_category55_012.wav",
+      "output_audio": "highest_estoi/Category055.wav",
+      "source_sha256": "89233fa337934a1933d72511e8363d26f4c4210f686de8c584d7ea236cc63e78"
+    },
+    {
+      "category": "Category55",
+      "selection": "lowest_estoi",
+      "sample_id": 33,
+      "quality": 0.3961283024827904,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category55/bo_captcha/bo_category55_033.wav",
+      "output_audio": "lowest_estoi/Category055.wav",
+      "source_sha256": "67b7438e2887c193ef4294af50fe15b7ff05131200f0192ded62f3f4d3523b2a"
+    },
+    {
+      "category": "Category56",
+      "selection": "highest_estoi",
+      "sample_id": 11,
+      "quality": 0.9020949824590488,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category56/bo_captcha/bo_category56_011.wav",
+      "output_audio": "highest_estoi/Category056.wav",
+      "source_sha256": "a1b876a111abdb5262311eca70a44f90daaf74217b370fcb382817b759062bd7"
+    },
+    {
+      "category": "Category56",
+      "selection": "lowest_estoi",
+      "sample_id": 85,
+      "quality": 0.32950410097572874,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category56/bo_captcha/bo_category56_085.wav",
+      "output_audio": "lowest_estoi/Category056.wav",
+      "source_sha256": "b380856f0fe92f483b62c360af588cf750a9728f7bceb0c56136d6ba94d457ab"
+    },
+    {
+      "category": "Category57",
+      "selection": "highest_estoi",
+      "sample_id": 3,
+      "quality": 0.9511498219496857,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category57/bo_captcha/bo_category57_003.wav",
+      "output_audio": "highest_estoi/Category057.wav",
+      "source_sha256": "46944403375886d47d46dc532ce8b915e00842dbe305ad6639c9ae6f2ed2e7a2"
+    },
+    {
+      "category": "Category57",
+      "selection": "lowest_estoi",
+      "sample_id": 139,
+      "quality": 0.5482305954289053,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category57/bo_captcha/bo_category57_139.wav",
+      "output_audio": "lowest_estoi/Category057.wav",
+      "source_sha256": "13ba5acbd30283c35be17429535dbb2de2ec9eec730403c7dced848b9ca8b443"
+    },
+    {
+      "category": "Category58",
+      "selection": "highest_estoi",
+      "sample_id": 147,
+      "quality": 0.8871683997805196,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category58/bo_captcha/bo_category58_147.wav",
+      "output_audio": "highest_estoi/Category058.wav",
+      "source_sha256": "10e3fa3fa6ab8acf020bf3bfd67a776eae75a6f91acd83883e92a4f7c4c96259"
+    },
+    {
+      "category": "Category58",
+      "selection": "lowest_estoi",
+      "sample_id": 19,
+      "quality": 0.28552296463757965,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category58/bo_captcha/bo_category58_019.wav",
+      "output_audio": "lowest_estoi/Category058.wav",
+      "source_sha256": "2be56b42be260527c6e006d18913500df7e75927889c3870ee20b5c3c2273903"
+    },
+    {
+      "category": "Category59",
+      "selection": "highest_estoi",
+      "sample_id": 130,
+      "quality": 0.9765325245792867,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category59/bo_captcha/bo_category59_130.wav",
+      "output_audio": "highest_estoi/Category059.wav",
+      "source_sha256": "2992bb90dc7ca2b1f093f5c2421e79d6111abb96623e52a4dc75b4baa461f0af"
+    },
+    {
+      "category": "Category59",
+      "selection": "lowest_estoi",
+      "sample_id": 14,
+      "quality": 0.5013742386686504,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category59/bo_captcha/bo_category59_014.wav",
+      "output_audio": "lowest_estoi/Category059.wav",
+      "source_sha256": "d7b7ff258ad206b8ec19f8dce50015bbd2c85a4538e691ada4a76052e2564f76"
+    },
+    {
+      "category": "Category60",
+      "selection": "highest_estoi",
+      "sample_id": 162,
+      "quality": 0.9744058784048614,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category60/bo_captcha/bo_category60_162.wav",
+      "output_audio": "highest_estoi/Category060.wav",
+      "source_sha256": "f01e14ad6c440bc38e89ad1aa66df935b2739d966a77d6e134ab6545b4eaa65d"
+    },
+    {
+      "category": "Category60",
+      "selection": "lowest_estoi",
+      "sample_id": 42,
+      "quality": 0.604524699383202,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category60/bo_captcha/bo_category60_042.wav",
+      "output_audio": "lowest_estoi/Category060.wav",
+      "source_sha256": "703fe721eddec756ce3f8bcb277f7b490d5afff3ea0cb7145354ccc450bd03b1"
+    },
+    {
+      "category": "Category61",
+      "selection": "highest_estoi",
+      "sample_id": 28,
+      "quality": 0.8710977929929845,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category61/bo_captcha/bo_category61_028.wav",
+      "output_audio": "highest_estoi/Category061.wav",
+      "source_sha256": "94a30ddd7182bf0190c173662d92b0bd4ffe35f5cd3daf48416e25b801a4fb55"
+    },
+    {
+      "category": "Category61",
+      "selection": "lowest_estoi",
+      "sample_id": 105,
+      "quality": 0.35310808129028054,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category61/bo_captcha/bo_category61_105.wav",
+      "output_audio": "lowest_estoi/Category061.wav",
+      "source_sha256": "c8b09933f9fec784ab3a1caf48c0e738b5ff1f549e3c0493303b5abbb3de27d6"
+    },
+    {
+      "category": "Category62",
+      "selection": "highest_estoi",
+      "sample_id": 107,
+      "quality": 0.9738287292440637,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category62/bo_captcha/bo_category62_107.wav",
+      "output_audio": "highest_estoi/Category062.wav",
+      "source_sha256": "9f09a6ef7cb6b5f7dd0953ef1e0c1e29da21bdc9ca23f430d2ed6558bb213b6c"
+    },
+    {
+      "category": "Category62",
+      "selection": "lowest_estoi",
+      "sample_id": 159,
+      "quality": 0.4516742953522828,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category62/bo_captcha/bo_category62_159.wav",
+      "output_audio": "lowest_estoi/Category062.wav",
+      "source_sha256": "e34595c7bd92208ecf84520c047f1c8fb389d6edf49c2057b426c50c64529b77"
+    },
+    {
+      "category": "Category63",
+      "selection": "highest_estoi",
+      "sample_id": 9,
+      "quality": 0.9438780743026544,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category63/bo_captcha/bo_category63_009.wav",
+      "output_audio": "highest_estoi/Category063.wav",
+      "source_sha256": "12e5864b9c6e878f3c349622bfb491759e136ef4aa3d150ff2b108fc328b5fd1"
+    },
+    {
+      "category": "Category63",
+      "selection": "lowest_estoi",
+      "sample_id": 73,
+      "quality": 0.534126170273806,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category63/bo_captcha/bo_category63_073.wav",
+      "output_audio": "lowest_estoi/Category063.wav",
+      "source_sha256": "6760c6e26bc3128c7c44e998720d9e2fa13be70d13797f5e3cb11448436d0b6e"
+    },
+    {
+      "category": "Category64",
+      "selection": "highest_estoi",
+      "sample_id": 154,
+      "quality": 0.9783514337012383,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category64/bo_captcha/bo_category64_154.wav",
+      "output_audio": "highest_estoi/Category064.wav",
+      "source_sha256": "b2710c5feee833b04e478d887e87ce12d9a9ac34d49d2f116b1b98a03b1135db"
+    },
+    {
+      "category": "Category64",
+      "selection": "lowest_estoi",
+      "sample_id": 196,
+      "quality": 0.3368603150471947,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category64/bo_captcha/bo_category64_196.wav",
+      "output_audio": "lowest_estoi/Category064.wav",
+      "source_sha256": "9f9f60cef3fba150734d5c25571386017d7719f118a5ef8370a44f01ae0b4df3"
+    },
+    {
+      "category": "Category65",
+      "selection": "highest_estoi",
+      "sample_id": 66,
+      "quality": 0.9295661593156769,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category65/bo_captcha/bo_category65_066.wav",
+      "output_audio": "highest_estoi/Category065.wav",
+      "source_sha256": "91ae3f7c995f4c7a2802e57953929bb8f4b3a85bba638e40931227dd25304447"
+    },
+    {
+      "category": "Category65",
+      "selection": "lowest_estoi",
+      "sample_id": 155,
+      "quality": 0.3917769564895407,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category65/bo_captcha/bo_category65_155.wav",
+      "output_audio": "lowest_estoi/Category065.wav",
+      "source_sha256": "54c0d2eaa5e406eb98b3464daa5302a60cbb57d3538c7dcf26d523ab1e4d3ee4"
+    },
+    {
+      "category": "Category66",
+      "selection": "highest_estoi",
+      "sample_id": 1,
+      "quality": 0.9157476998014814,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category66/bo_captcha/bo_category66_001.wav",
+      "output_audio": "highest_estoi/Category066.wav",
+      "source_sha256": "c5201f6157a6cccfa14d48722235bbcc3c95d32ec76372b60f085b9bfa97a649"
+    },
+    {
+      "category": "Category66",
+      "selection": "lowest_estoi",
+      "sample_id": 24,
+      "quality": 0.42037145227470823,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category66/bo_captcha/bo_category66_024.wav",
+      "output_audio": "lowest_estoi/Category066.wav",
+      "source_sha256": "7a8615716632e15cebdab65fd1f0fcff25e2f898013805692975fe34b12e324d"
+    },
+    {
+      "category": "Category67",
+      "selection": "highest_estoi",
+      "sample_id": 19,
+      "quality": 0.9043912447758881,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category67/bo_captcha/bo_category67_019.wav",
+      "output_audio": "highest_estoi/Category067.wav",
+      "source_sha256": "4b157551a86a4fae030d71529875ce4f5b28bde24cce54d7b45c1e1df7e37468"
+    },
+    {
+      "category": "Category67",
+      "selection": "lowest_estoi",
+      "sample_id": 133,
+      "quality": 0.37896917600423263,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category67/bo_captcha/bo_category67_133.wav",
+      "output_audio": "lowest_estoi/Category067.wav",
+      "source_sha256": "947215855cb3851bf54ac871dfdfd30bb7071bffffd73563b98745800eedae6a"
+    },
+    {
+      "category": "Category68",
+      "selection": "highest_estoi",
+      "sample_id": 79,
+      "quality": 0.9518640914178174,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category68/bo_captcha/bo_category68_079.wav",
+      "output_audio": "highest_estoi/Category068.wav",
+      "source_sha256": "d6e855e4509ecbe99a64198efe5d05089d9e48a84a659cfbea4b3e3a73981bb3"
+    },
+    {
+      "category": "Category68",
+      "selection": "lowest_estoi",
+      "sample_id": 63,
+      "quality": 0.4020148095247045,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category68/bo_captcha/bo_category68_063.wav",
+      "output_audio": "lowest_estoi/Category068.wav",
+      "source_sha256": "cbcc905c492f24ea270352f2f480b5c7bfcb5e8cc52aab1c70ff9623e1983979"
+    },
+    {
+      "category": "Category69",
+      "selection": "highest_estoi",
+      "sample_id": 92,
+      "quality": 0.9390237431798519,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category69/bo_captcha/bo_category69_092.wav",
+      "output_audio": "highest_estoi/Category069.wav",
+      "source_sha256": "c9d5d4240433cac909c43aab43811d9c7fc8f6dce988ef7f5a81659db281738f"
+    },
+    {
+      "category": "Category69",
+      "selection": "lowest_estoi",
+      "sample_id": 185,
+      "quality": 0.3087721416241077,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category69/bo_captcha/bo_category69_185.wav",
+      "output_audio": "lowest_estoi/Category069.wav",
+      "source_sha256": "a97e36027f88ded29f8f70993ae2803a1eb7e0275facad9f73706e53cfbd2297"
+    },
+    {
+      "category": "Category70",
+      "selection": "highest_estoi",
+      "sample_id": 162,
+      "quality": 0.945923572516695,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category70/bo_captcha/bo_category70_162.wav",
+      "output_audio": "highest_estoi/Category070.wav",
+      "source_sha256": "e8d6986c4186c068acad99e34a3ec2c1080b21a35623f2a434e18aaefcb9d32b"
+    },
+    {
+      "category": "Category70",
+      "selection": "lowest_estoi",
+      "sample_id": 173,
+      "quality": 0.40338960793136996,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category70/bo_captcha/bo_category70_173.wav",
+      "output_audio": "lowest_estoi/Category070.wav",
+      "source_sha256": "f8d658a719d0485b9ee1d683b6d02244a2b015553d738b21c939c5eff6e37fa5"
+    },
+    {
+      "category": "Category71",
+      "selection": "highest_estoi",
+      "sample_id": 111,
+      "quality": 0.9642352885715066,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category71/bo_captcha/bo_category71_111.wav",
+      "output_audio": "highest_estoi/Category071.wav",
+      "source_sha256": "3d894dc43980aca2f19f1ac711e9dc6f7d60a6438ef191f5e4757c01002ec145"
+    },
+    {
+      "category": "Category71",
+      "selection": "lowest_estoi",
+      "sample_id": 179,
+      "quality": 0.5810788085353419,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category71/bo_captcha/bo_category71_179.wav",
+      "output_audio": "lowest_estoi/Category071.wav",
+      "source_sha256": "b077a37ebb46edd96cc7273704a5bebaba38e70c22eb4ffa6fa581bea9d43d95"
+    },
+    {
+      "category": "Category72",
+      "selection": "highest_estoi",
+      "sample_id": 7,
+      "quality": 0.9310381696352784,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category72/bo_captcha/bo_category72_007.wav",
+      "output_audio": "highest_estoi/Category072.wav",
+      "source_sha256": "bb809cd4b81dcf463699d06f0b031ad388954247745b17f532df575186875991"
+    },
+    {
+      "category": "Category72",
+      "selection": "lowest_estoi",
+      "sample_id": 193,
+      "quality": 0.5554171026228292,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category72/bo_captcha/bo_category72_193.wav",
+      "output_audio": "lowest_estoi/Category072.wav",
+      "source_sha256": "c983e0383636f0a4f1462f92e7aea85ad724627aefba28a8ddc0e8eaac49b5e2"
+    },
+    {
+      "category": "Category73",
+      "selection": "highest_estoi",
+      "sample_id": 100,
+      "quality": 0.9177649671997151,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category73/bo_captcha/bo_category73_100.wav",
+      "output_audio": "highest_estoi/Category073.wav",
+      "source_sha256": "d75b52c403c90b646be7c0b695a66ffa8b3aca163dc1460b2ed48f9ee2d061a5"
+    },
+    {
+      "category": "Category73",
+      "selection": "lowest_estoi",
+      "sample_id": 182,
+      "quality": 0.33744944042669583,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category73/bo_captcha/bo_category73_182.wav",
+      "output_audio": "lowest_estoi/Category073.wav",
+      "source_sha256": "862ef05933eb87bea9226da709195e24faf476b76360cce0270eb8e70a1145eb"
+    },
+    {
+      "category": "Category74",
+      "selection": "highest_estoi",
+      "sample_id": 168,
+      "quality": 0.9618772985671736,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category74/bo_captcha/bo_category74_168.wav",
+      "output_audio": "highest_estoi/Category074.wav",
+      "source_sha256": "cef8de9302f2012a84abef67d155212c985b5eb6d5b1561acfb83df71ca630e0"
+    },
+    {
+      "category": "Category74",
+      "selection": "lowest_estoi",
+      "sample_id": 132,
+      "quality": 0.3117639843154964,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category74/bo_captcha/bo_category74_132.wav",
+      "output_audio": "lowest_estoi/Category074.wav",
+      "source_sha256": "5e19bccefa142f003dadc9daa2192fd406978a708aaeeead5af0329e788e471a"
+    },
+    {
+      "category": "Category75",
+      "selection": "highest_estoi",
+      "sample_id": 8,
+      "quality": 0.9608404540534438,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category75/bo_captcha/bo_category75_008.wav",
+      "output_audio": "highest_estoi/Category075.wav",
+      "source_sha256": "2c046073113098fe8c200d1fa26d7cfd1cccafe876e8c8e66e1fcbe96e684d07"
+    },
+    {
+      "category": "Category75",
+      "selection": "lowest_estoi",
+      "sample_id": 194,
+      "quality": 0.37416690417018855,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category75/bo_captcha/bo_category75_194.wav",
+      "output_audio": "lowest_estoi/Category075.wav",
+      "source_sha256": "e0c78e62c826814eb5398701b683e1c2837836f5df3f4c3870d355d1495a7a9e"
+    },
+    {
+      "category": "Category76",
+      "selection": "highest_estoi",
+      "sample_id": 3,
+      "quality": 0.892298796418062,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category76/bo_captcha/bo_category76_003.wav",
+      "output_audio": "highest_estoi/Category076.wav",
+      "source_sha256": "39e7f385f8523bdc5e5136e4b7b4ef5435266bf0341430782b63e773f6e77805"
+    },
+    {
+      "category": "Category76",
+      "selection": "lowest_estoi",
+      "sample_id": 36,
+      "quality": 0.610167053291694,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category76/bo_captcha/bo_category76_036.wav",
+      "output_audio": "lowest_estoi/Category076.wav",
+      "source_sha256": "d29feef4f7aa969232eb475bb4ffd3d98a2be9d222b3f289cd462f357a7689c8"
+    },
+    {
+      "category": "Category77",
+      "selection": "highest_estoi",
+      "sample_id": 93,
+      "quality": 0.9371189800090314,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category77/bo_captcha/bo_category77_093.wav",
+      "output_audio": "highest_estoi/Category077.wav",
+      "source_sha256": "11a59bcea64b38feee1a75f2b8bfe7d1750e107ea56b1c08d5d2d202dc928740"
+    },
+    {
+      "category": "Category77",
+      "selection": "lowest_estoi",
+      "sample_id": 104,
+      "quality": 0.5190069419574389,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category77/bo_captcha/bo_category77_104.wav",
+      "output_audio": "lowest_estoi/Category077.wav",
+      "source_sha256": "29d0966afeafb8d351a459f2d5949e22cebb41671f30cc9d02c8d364892d55c5"
+    },
+    {
+      "category": "Category78",
+      "selection": "highest_estoi",
+      "sample_id": 15,
+      "quality": 0.8476369161075711,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category78/bo_captcha/bo_category78_015.wav",
+      "output_audio": "highest_estoi/Category078.wav",
+      "source_sha256": "c139af785936f06943c395ff619517a1629b538418655948e4cb458d4a0a344b"
+    },
+    {
+      "category": "Category78",
+      "selection": "lowest_estoi",
+      "sample_id": 26,
+      "quality": 0.498846455074473,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category78/bo_captcha/bo_category78_026.wav",
+      "output_audio": "lowest_estoi/Category078.wav",
+      "source_sha256": "0cabf6ac20b1c4397c264bae5362bafa0c76d4c5ebc434707759b440b18581b5"
+    },
+    {
+      "category": "Category79",
+      "selection": "highest_estoi",
+      "sample_id": 150,
+      "quality": 0.8817846786213669,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category79/bo_captcha/bo_category79_150.wav",
+      "output_audio": "highest_estoi/Category079.wav",
+      "source_sha256": "d0cc63dc5932f259e7cb27c9e4ed822c457e7f2aef0a53e72b46954c7c7b1fb2"
+    },
+    {
+      "category": "Category79",
+      "selection": "lowest_estoi",
+      "sample_id": 144,
+      "quality": 0.36653493250760505,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category79/bo_captcha/bo_category79_144.wav",
+      "output_audio": "lowest_estoi/Category079.wav",
+      "source_sha256": "38ea17d8bc452fd913ef3fd3c949d0d65d9de094a4a7f13f87f49f8f762eea4d"
+    },
+    {
+      "category": "Category80",
+      "selection": "highest_estoi",
+      "sample_id": 83,
+      "quality": 0.9121984764726159,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category80/bo_captcha/bo_category80_083.wav",
+      "output_audio": "highest_estoi/Category080.wav",
+      "source_sha256": "1698df8bc28f8742b56cd993582ae8932bdd22fbb560301ed46acf0c7402ddbf"
+    },
+    {
+      "category": "Category80",
+      "selection": "lowest_estoi",
+      "sample_id": 61,
+      "quality": 0.29852162556626755,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category80/bo_captcha/bo_category80_061.wav",
+      "output_audio": "lowest_estoi/Category080.wav",
+      "source_sha256": "4c831e54966ee454fa5bcd4f08b69e0ebb864f3b75af8995bf4f34cc216e79f8"
+    },
+    {
+      "category": "Category81",
+      "selection": "highest_estoi",
+      "sample_id": 138,
+      "quality": 0.9344410508564376,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category81/bo_captcha/bo_category81_138.wav",
+      "output_audio": "highest_estoi/Category081.wav",
+      "source_sha256": "fdbd51a8607ff154cac499963d774ef6b58ae5d2aae9210146fceaca0f5c34bf"
+    },
+    {
+      "category": "Category81",
+      "selection": "lowest_estoi",
+      "sample_id": 178,
+      "quality": 0.44441926159697503,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category81/bo_captcha/bo_category81_178.wav",
+      "output_audio": "lowest_estoi/Category081.wav",
+      "source_sha256": "e7e8292185efc8f50f7d2b89d22f98c306a73471defb262c91db801a2e3e54bf"
+    },
+    {
+      "category": "Category82",
+      "selection": "highest_estoi",
+      "sample_id": 6,
+      "quality": 0.9519958459864587,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category82/bo_captcha/bo_category82_006.wav",
+      "output_audio": "highest_estoi/Category082.wav",
+      "source_sha256": "37e41ff2312acf7f58590977ef0f882b5c222d5e9bf33fe6308241c4e48d466e"
+    },
+    {
+      "category": "Category82",
+      "selection": "lowest_estoi",
+      "sample_id": 132,
+      "quality": 0.5514352648580425,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category82/bo_captcha/bo_category82_132.wav",
+      "output_audio": "lowest_estoi/Category082.wav",
+      "source_sha256": "15da7be2884b8e7291961ce98dac405c65fb5b6e61a7e0587857da2e62af9bc2"
+    },
+    {
+      "category": "Category83",
+      "selection": "highest_estoi",
+      "sample_id": 15,
+      "quality": 0.9376333784909262,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category83/bo_captcha/bo_category83_015.wav",
+      "output_audio": "highest_estoi/Category083.wav",
+      "source_sha256": "c784e84461a1cef966ed70683d918d817779cac9bf7462c551edac13a90da732"
+    },
+    {
+      "category": "Category83",
+      "selection": "lowest_estoi",
+      "sample_id": 18,
+      "quality": 0.40076495114549837,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category83/bo_captcha/bo_category83_018.wav",
+      "output_audio": "lowest_estoi/Category083.wav",
+      "source_sha256": "f7229df40f31e18424f3156dcb023659735a266f56feb0dab128e2fd86bbc220"
+    },
+    {
+      "category": "Category84",
+      "selection": "highest_estoi",
+      "sample_id": 5,
+      "quality": 0.9376600643074444,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category84/bo_captcha/bo_category84_005.wav",
+      "output_audio": "highest_estoi/Category084.wav",
+      "source_sha256": "6496209991eecd239eb1ccfc4f90d02b71c7e58d91c4ba707e65418e464bedfb"
+    },
+    {
+      "category": "Category84",
+      "selection": "lowest_estoi",
+      "sample_id": 152,
+      "quality": 0.5302165589605145,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category84/bo_captcha/bo_category84_152.wav",
+      "output_audio": "lowest_estoi/Category084.wav",
+      "source_sha256": "257f8a3b7d786a4e092d228afefe699b8ea22b1bd535f235d05e9c461d2e3199"
+    },
+    {
+      "category": "Category85",
+      "selection": "highest_estoi",
+      "sample_id": 46,
+      "quality": 0.9716698868301648,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category85/bo_captcha/bo_category85_046.wav",
+      "output_audio": "highest_estoi/Category085.wav",
+      "source_sha256": "bd768c855dbc5116fe0ad86390f0f32e697f1a6a2589c35686edd65a44c9a086"
+    },
+    {
+      "category": "Category85",
+      "selection": "lowest_estoi",
+      "sample_id": 48,
+      "quality": 0.5200421373435322,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category85/bo_captcha/bo_category85_048.wav",
+      "output_audio": "lowest_estoi/Category085.wav",
+      "source_sha256": "38be3b4a0e88f1be285326b83baa0635d7fe377b46dd35001abd485f9b5ade44"
+    },
+    {
+      "category": "Category86",
+      "selection": "highest_estoi",
+      "sample_id": 7,
+      "quality": 0.9384338917551601,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category86/bo_captcha/bo_category86_007.wav",
+      "output_audio": "highest_estoi/Category086.wav",
+      "source_sha256": "0b2276910ee1885ed27f6050151c5adf451671add8bacf7f92162c214b72417f"
+    },
+    {
+      "category": "Category86",
+      "selection": "lowest_estoi",
+      "sample_id": 164,
+      "quality": 0.32193687831368656,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category86/bo_captcha/bo_category86_164.wav",
+      "output_audio": "lowest_estoi/Category086.wav",
+      "source_sha256": "03fc3a68a907d0c7e364c41deb123c5d9dd2ff3250ad58e443a1fb3123ffde46"
+    },
+    {
+      "category": "Category87",
+      "selection": "highest_estoi",
+      "sample_id": 126,
+      "quality": 0.9417268150174908,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category87/bo_captcha/bo_category87_126.wav",
+      "output_audio": "highest_estoi/Category087.wav",
+      "source_sha256": "d2e55c6f8ade485fb7aed532bd7978c7a0a7a59f9ed38142e6245f9e48e066bc"
+    },
+    {
+      "category": "Category87",
+      "selection": "lowest_estoi",
+      "sample_id": 130,
+      "quality": 0.4285265147480674,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category87/bo_captcha/bo_category87_130.wav",
+      "output_audio": "lowest_estoi/Category087.wav",
+      "source_sha256": "ed66dad93bffa55ea041899ea232a93ebc90b567b79f0f2031e3e6097c70fb2a"
+    },
+    {
+      "category": "Category88",
+      "selection": "highest_estoi",
+      "sample_id": 56,
+      "quality": 0.9003586955296484,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category88/bo_captcha/bo_category88_056.wav",
+      "output_audio": "highest_estoi/Category088.wav",
+      "source_sha256": "6d92d9948d135090213428f167fd300d91c7bcc139ccd6e3e414d2347b2f2722"
+    },
+    {
+      "category": "Category88",
+      "selection": "lowest_estoi",
+      "sample_id": 128,
+      "quality": 0.38441756577021297,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category88/bo_captcha/bo_category88_128.wav",
+      "output_audio": "lowest_estoi/Category088.wav",
+      "source_sha256": "a2ca23817480cab3c504e47e8e17c4697edeb1ff11a2a1501b209d651fbc4c37"
+    },
+    {
+      "category": "Category89",
+      "selection": "highest_estoi",
+      "sample_id": 19,
+      "quality": 0.9365369608501781,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category89/bo_captcha/bo_category89_019.wav",
+      "output_audio": "highest_estoi/Category089.wav",
+      "source_sha256": "ecec74d64ca2c67755489fae759c2cfdd61d7ef6d986100f7d70d6cb2134aab1"
+    },
+    {
+      "category": "Category89",
+      "selection": "lowest_estoi",
+      "sample_id": 3,
+      "quality": 0.5272224276842311,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category89/bo_captcha/bo_category89_003.wav",
+      "output_audio": "lowest_estoi/Category089.wav",
+      "source_sha256": "bd536a1d4b6720a296affc04ac67d3d04964e48c0e655785b825d4d739ee976d"
+    },
+    {
+      "category": "Category90",
+      "selection": "highest_estoi",
+      "sample_id": 9,
+      "quality": 0.9655821517518356,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category90/bo_captcha/bo_category90_009.wav",
+      "output_audio": "highest_estoi/Category090.wav",
+      "source_sha256": "4a628b7aa4d07967d9c08a9d0794352c87e387321638c8fcbeecfe32816d6a6c"
+    },
+    {
+      "category": "Category90",
+      "selection": "lowest_estoi",
+      "sample_id": 151,
+      "quality": 0.14680932160551438,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category90/bo_captcha/bo_category90_151.wav",
+      "output_audio": "lowest_estoi/Category090.wav",
+      "source_sha256": "dcbfc954037da2d4f9b5965cb0db1b09cf3af6d9e0f2e3164e67737127ee41e5"
+    },
+    {
+      "category": "Category91",
+      "selection": "highest_estoi",
+      "sample_id": 122,
+      "quality": 0.9211805792145695,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category91/bo_captcha/bo_category91_122.wav",
+      "output_audio": "highest_estoi/Category091.wav",
+      "source_sha256": "f44bbe36a8af2a2c15d01b293f5bc4165e8f34a00eac8775f7762303c734e089"
+    },
+    {
+      "category": "Category91",
+      "selection": "lowest_estoi",
+      "sample_id": 197,
+      "quality": 0.20808629683932295,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category91/bo_captcha/bo_category91_197.wav",
+      "output_audio": "lowest_estoi/Category091.wav",
+      "source_sha256": "06cf510488eb79569dd3863fd3087969a9daf530492b827d11ff3cde6ea07b7a"
+    },
+    {
+      "category": "Category92",
+      "selection": "highest_estoi",
+      "sample_id": 53,
+      "quality": 0.9627934239622855,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category92/bo_captcha/bo_category92_053.wav",
+      "output_audio": "highest_estoi/Category092.wav",
+      "source_sha256": "da74a939c7d849b73037424fae28383d3cc79d6ffe9c5789bf1497646532af9a"
+    },
+    {
+      "category": "Category92",
+      "selection": "lowest_estoi",
+      "sample_id": 9,
+      "quality": 0.5539576135392048,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category92/bo_captcha/bo_category92_009.wav",
+      "output_audio": "lowest_estoi/Category092.wav",
+      "source_sha256": "01f358798e72ec83b8e70be5923d333bf92f35658cff0a0dc8fe746e0d09d4d4"
+    },
+    {
+      "category": "Category93",
+      "selection": "highest_estoi",
+      "sample_id": 171,
+      "quality": 0.9426703080021626,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category93/bo_captcha/bo_category93_171.wav",
+      "output_audio": "highest_estoi/Category093.wav",
+      "source_sha256": "fb4881a91f50d0d0149048a8993f0ef2b2454ca7f98ab45123423f32f21ffd7c"
+    },
+    {
+      "category": "Category93",
+      "selection": "lowest_estoi",
+      "sample_id": 4,
+      "quality": 0.5588748748691805,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category93/bo_captcha/bo_category93_004.wav",
+      "output_audio": "lowest_estoi/Category093.wav",
+      "source_sha256": "de93977b9a8f09f60f0cd90c5210283968aa8c975a1a0104acd918a14d4c7b02"
+    },
+    {
+      "category": "Category94",
+      "selection": "highest_estoi",
+      "sample_id": 12,
+      "quality": 0.8821978661735387,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category94/bo_captcha/bo_category94_012.wav",
+      "output_audio": "highest_estoi/Category094.wav",
+      "source_sha256": "e61c398578e90391f8259c585c5abae4ce457aad9c34ae61429d7f4a74394aa0"
+    },
+    {
+      "category": "Category94",
+      "selection": "lowest_estoi",
+      "sample_id": 195,
+      "quality": 0.3049741981375954,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category94/bo_captcha/bo_category94_195.wav",
+      "output_audio": "lowest_estoi/Category094.wav",
+      "source_sha256": "6e69bdcc715f7bafc64ba4ac2c8fa76da67537150370a7c3d73fab3db2a8b9ca"
+    },
+    {
+      "category": "Category95",
+      "selection": "highest_estoi",
+      "sample_id": 26,
+      "quality": 0.8818786625776613,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category95/bo_captcha/bo_category95_026.wav",
+      "output_audio": "highest_estoi/Category095.wav",
+      "source_sha256": "2bef7e7f19cb33f31e791500491fb28c3f48488cb2a4b76d4312b0ec67becbb0"
+    },
+    {
+      "category": "Category95",
+      "selection": "lowest_estoi",
+      "sample_id": 115,
+      "quality": 0.47539041554311473,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category95/bo_captcha/bo_category95_115.wav",
+      "output_audio": "lowest_estoi/Category095.wav",
+      "source_sha256": "24f68438f749d22e472c52ca93efdd56280bcf83c78152c64fe720441ea2a811"
+    },
+    {
+      "category": "Category96",
+      "selection": "highest_estoi",
+      "sample_id": 11,
+      "quality": 0.9664197420444578,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category96/bo_captcha/bo_category96_011.wav",
+      "output_audio": "highest_estoi/Category096.wav",
+      "source_sha256": "83bfec61e24cc58aded720d9a4e8b9f8b4dacc1c78869f1e3bd526b3ffab4956"
+    },
+    {
+      "category": "Category96",
+      "selection": "lowest_estoi",
+      "sample_id": 55,
+      "quality": 0.4999879523078124,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category96/bo_captcha/bo_category96_055.wav",
+      "output_audio": "lowest_estoi/Category096.wav",
+      "source_sha256": "a393ec1df74c403bcf360804a45ed327152bfd81886b0a0176e40980627af044"
+    },
+    {
+      "category": "Category97",
+      "selection": "highest_estoi",
+      "sample_id": 17,
+      "quality": 0.915450995175229,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category97/bo_captcha/bo_category97_017.wav",
+      "output_audio": "highest_estoi/Category097.wav",
+      "source_sha256": "449a3895b8000766bbd73fe702f50a65a2cacc07bc644dc9048d0279055d5f3c"
+    },
+    {
+      "category": "Category97",
+      "selection": "lowest_estoi",
+      "sample_id": 165,
+      "quality": 0.44124001978591215,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category97/bo_captcha/bo_category97_165.wav",
+      "output_audio": "lowest_estoi/Category097.wav",
+      "source_sha256": "c08cf955c5b26af312c0da057765de2c27e04fe962084bf5ef4c24b0f4655e30"
+    },
+    {
+      "category": "Category98",
+      "selection": "highest_estoi",
+      "sample_id": 129,
+      "quality": 0.8827564886710032,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category98/bo_captcha/bo_category98_129.wav",
+      "output_audio": "highest_estoi/Category098.wav",
+      "source_sha256": "0689ef7546cfbfb6bd5940d44a11219e1368aa7d056c1b146b0b7af9ebdc0a1f"
+    },
+    {
+      "category": "Category98",
+      "selection": "lowest_estoi",
+      "sample_id": 49,
+      "quality": 0.3570703294786607,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category98/bo_captcha/bo_category98_049.wav",
+      "output_audio": "lowest_estoi/Category098.wav",
+      "source_sha256": "4e4da814c40afb44bf7c1c0ccba20ef45b40eaf166652f93f2e4af3cb0956b5a"
+    },
+    {
+      "category": "Category99",
+      "selection": "highest_estoi",
+      "sample_id": 75,
+      "quality": 0.8501378714765764,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category99/bo_captcha/bo_category99_075.wav",
+      "output_audio": "highest_estoi/Category099.wav",
+      "source_sha256": "392fa5dc33bab26b8937ec7e6bd3c8a7f73372ec50aa0c3818314382542fb9a9"
+    },
+    {
+      "category": "Category99",
+      "selection": "lowest_estoi",
+      "sample_id": 55,
+      "quality": 0.46984270518411253,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category99/bo_captcha/bo_category99_055.wav",
+      "output_audio": "lowest_estoi/Category099.wav",
+      "source_sha256": "ef0b70521252cb5a06a843654c1fb62fd0dd530f5e6d346c0146be0f17d1b09c"
+    },
+    {
+      "category": "Category100",
+      "selection": "highest_estoi",
+      "sample_id": 6,
+      "quality": 0.8919349088610654,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category100/bo_captcha/bo_category100_006.wav",
+      "output_audio": "highest_estoi/Category100.wav",
+      "source_sha256": "3bf94a43efceaff74d22e27af086942e5502b389b7a91d0dd699af23841de399"
+    },
+    {
+      "category": "Category100",
+      "selection": "lowest_estoi",
+      "sample_id": 54,
+      "quality": 0.2310841553688516,
+      "quality_metric": "ESTOI",
+      "source_audio": "/data/daiyu/experiment9/test_parameter/test_S64_R3/Category100/bo_captcha/bo_category100_054.wav",
+      "output_audio": "lowest_estoi/Category100.wav",
+      "source_sha256": "57fd3b0dd71941fb8063506155b0bf7f62c9552e8d8500f518412253c71b486e"
+    }
+  ]
+}
